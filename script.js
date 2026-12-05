@@ -3,7 +3,7 @@ const LINKS = {
   whatsapp: "https://wa.me/919811591462",
   linkedin: "https://www.linkedin.com/in/harshita-gupta-50b282268",
   behance: "https://www.behance.net/harshitagupta77",
-  cv: "https://drive.google.com/file/d/1yXRQzdnjBl7WJQgD3dMqkDb7dCegwqY5/view?usp=drivesdk"
+  cv: "https://drive.google.com/file/d/1m_A27E-FJ55MFRb5DruPrm93U80mzusA/view?usp=drivesdk"
 };
 
 const IMG = {
