@@ -1,189 +1,189 @@
-/* Add your profile links here */
-const LINKS = {
-  whatsapp: "https://wa.me/919811591462",
-  linkedin: "https://www.linkedin.com/in/harshita-gupta-50b282268",
-  behance: "https://www.behance.net/harshitagupta77",
-  cv: "https://drive.google.com/file/d/1m_A27E-FJ55MFRb5DruPrm93U80mzusA/view?usp=drivesdk"
-};
-
-const IMG = {
-  "p1": "images/dark magazine.png",
-  "p2": "images/fashion magazine.png",
-  "p6": "images/luxury website.jpg",
-  "tomjerry": "images/tom.jpg",
-  "infly": "images/Infly_website.png",
-  "xntrova": "images/digital_website.png"
-};
-
+/* Harshita Portfolio - edit projects, skills and tools here */
+const WHATSAPP = '919811591462';
 const PROJECTS = [
-  {t:"Tom & Jerry Fan Website", k:"Interactive Web Design", img:"tomjerry", link:"https://hrshii-1603.github.io/tom-jerry-website/", cta:"Visit Website", d:"A playful, responsive fan tribute to the classic cat-and-mouse duo, with a hidden cheese hunt, flip-card character files, trivia, a quiz and a Team Tom vs Team Jerry poll."},
-  {t:"Infly Entertainment Music Website", k:"Responsive Web Design", img:"infly", link:"https://inflyentertainment.netlify.app/", cta:"Visit Website", d:"A responsive website for Infly Entertainment, a music promotion agency for Punjabi, Folk, Hindi and Haryanvi artists, in a bold, modern layout."},
-  {t:"Xntrova Digital Marketing Website", k:"Landing Page", img:"xntrova", link:"https://www.behance.net/gallery/256709553/Digital-Marketing-Website", cta:"View on Behance", d:"A clean, conversion-focused landing page for Xntrova, a digital marketing agency, presenting its SEO, ads, social media and web services with clear calls to action."},
-  {t:"Luxury Salon Website", k:"Web Design", img:"p6", link:"https://www.behance.net/gallery/243302317/Luxury-Salon-Website", cta:"View on Behance", d:"A responsive luxury salon website designed to deliver an elegant and smooth user experience."},
-  {t:"Dark Luxury Magazine Design", k:"Editorial", img:"p1", link:"https://www.behance.net/gallery/246849961/Dark-Luxury-Magazine-Design", cta:"View on Behance", d:"A bold, elegant magazine cover showcasing modern Indian fashion with flowing red fabric and a classy, powerful aesthetic."},
-  {t:"A Fashion Magazine", k:"Editorial", img:"p2", link:"https://www.behance.net/gallery/246849543/A-Fashion-Magazine", cta:"View on Behance", d:"A premium magazine cover series for The Fashion Vila exploring 2026 trends in a bold “Dark Luxury” style with clean, modern typography."}
+  { t: 'Tom & Jerry Fan Website', k: 'Interactive Web Design', g: 'web', img: 'tom', tint: '#FFE7B5', fit: 'contain', link: 'https://hrshii-1603.github.io/tom-jerry-website/', cta: 'Visit Website', d: 'A playful, responsive fan tribute to the classic cat-and-mouse duo, with a hidden cheese hunt, flip-card character files, trivia, a quiz and a Team Tom vs Team Jerry poll.' },
+  { t: 'Infly Entertainment Music Website', k: 'Responsive Web Design', g: 'web', img: 'infly', tint: '#DCCFFF', link: 'https://inflyentertainment.netlify.app/', cta: 'Visit Website', d: 'A responsive website for Infly Entertainment, a music promotion agency for Punjabi, Folk, Hindi and Haryanvi artists, in a bold, modern layout.' },
+  { t: 'Xntrova Digital Marketing Website', k: 'Landing Page', g: 'web', img: 'xntrova', tint: '#C9EDE2', link: 'https://www.behance.net/gallery/256709553/Digital-Marketing-Website', cta: 'View on Behance', d: 'A clean, conversion-focused landing page for Xntrova, a digital marketing agency, presenting its SEO, ads, social media and web services with clear calls to action.' },
+  { t: 'Luxury Salon Website', k: 'Web Design', g: 'web', img: 'salon', tint: '#FBD3E2', link: 'https://www.behance.net/gallery/243302317/Luxury-Salon-Website', cta: 'View on Behance', d: 'A responsive luxury salon website designed to deliver an elegant and smooth user experience.' },
+  { t: 'Dark Luxury Magazine Design', k: 'Editorial', g: 'print', img: 'darkmag', tint: '#FFE7B5', link: 'https://www.behance.net/gallery/246849961/Dark-Luxury-Magazine-Design', cta: 'View on Behance', d: 'A bold, elegant magazine cover showcasing modern Indian fashion with flowing red fabric and a classy, powerful aesthetic.' },
+  { t: 'A Fashion Magazine', k: 'Editorial', g: 'print', img: 'fashion', tint: '#DCCFFF', link: 'https://www.behance.net/gallery/246849543/A-Fashion-Magazine', cta: 'View on Behance', d: 'A premium magazine cover series for The Fashion Vila exploring 2026 trends in a bold “Dark Luxury” style with clean, modern typography.' }
 ];
+const phone = (c, label = '') => `<div class="phone ${c}"><div class="ph"></div><div class="l"></div><div class="l b"></div><button class="cta" type="button">${label}</button></div>`;
+const heart = '<svg viewBox="0 0 24 24"><path d="M12 21C3 15 1.500 10.500 3 7c1.800-4 7-4 9 0 2-4 7.200-4 9 0 1.500 3.500 0 8-9 14z"/></svg>';
+// name, description, little live demo, where the named pointer rests (% of the canvas)
 const SKILLS = [
-  {t:"UI Design", d:"Creating visually stunning and functional user interfaces", c:"#FFE3EE", i:'<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 9h16M9 9v11"/>'},
-  {t:"UX Research & Testing", d:"Understanding user needs through interviews, surveys and usability testing", c:"#FFF0C9", i:'<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/>'},
-  {t:"Wireframing", d:"Sketching low and high fidelity layouts to shape structure and flow", c:"#E4DBFF", i:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 13h8M8 16h5"/>'},
-  {t:"Prototyping", d:"Bringing ideas to life with clickable, interactive prototypes", c:"#E4DBFF", i:'<path d="M5 3l14 8-6 2-2 6z"/><path d="M13 13l6 6"/>'},
-  {t:"Interaction Design", d:"Designing micro-interactions and motion that make interfaces feel natural", c:"#FFE3EE", i:'<path d="M9 11V5a2 2 0 014 0v6"/><path d="M13 9a2 2 0 014 0v3a7 7 0 01-7 7h-.5A5.5 5.5 0 014 13.5V12a2 2 0 014 0"/>'},
-  {t:"Information Architecture", d:"Organizing content and navigation so users find what they need", c:"#FFF0C9", i:'<rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/>'},
-  {t:"Design Systems", d:"Building scalable and consistent components, styles and guidelines", c:"#FFF0C9", i:'<circle cx="7" cy="7" r="3"/><circle cx="17" cy="7" r="3"/><circle cx="7" cy="17" r="3"/><rect x="14" y="14" width="6" height="6" rx="1"/>'},
-  {t:"AI-Assisted Design", d:"Using AI tools like Stitch and Lovable to explore ideas and turn designs into working prototypes faster", c:"#E4DBFF", i:'<path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2 2.2.8-2.2.8L19 21l-.8-2.2-2.2-.8 2.2-.8z"/>'},
-  {t:"Graphic Design", d:"Crafting posters, magazine covers and emailers with strong visual storytelling", c:"#FFE3EE", i:'<path d="M12 19l7-7 3 3-7 7z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/>'}
+  ['UI Design', 'Creating visually stunning and functional user interfaces', phone('', 'Button'), 62, 62],
+  ['UX Research & Testing', 'Understanding user needs through interviews, surveys and usability testing', '<div class="notes"><div>interviews</div><div>surveys</div><div>usability tests</div><div>user needs</div><div>patterns</div><div>insights</div></div>', 70, 60],
+  ['Wireframing', 'Sketching low and high fidelity layouts to shape structure and flow', `<div class="flow">${phone('wire')}</div>`, 60, 40],
+  ['Prototyping', 'Bringing ideas to life with clickable, interactive prototypes', `<div class="flow" id="proto">${phone('', 'Tap me')}<div class="arrow"></div><div class="phone" style="opacity:.35"><div class="ph" style="background:var(--mint);display:grid;place-items:center;font:600 1.7rem var(--hand)">yay!</div><div class="l"></div><div class="l b"></div><button class="cta" type="button" style="background:var(--ink)">Back</button></div></div>`, 34, 66],
+  ['Interaction Design', 'Designing micro-interactions and motion that make interfaces feel natural', `<div class="toys"><button class="tog" type="button" aria-pressed="false" aria-label="Toggle"></button><button class="like" type="button" aria-pressed="false" aria-label="Like">${heart}</button><input type="range" id="size" min="30" max="90" value="48" aria-label="Shape size"><div class="dot"></div></div>`, 66, 66],
+  ['Information Architecture', 'Organizing content and navigation so users find what they need', '<div class="map"><b>Home</b><div class="v"></div><div class="kids"><b>Work</b><b>About</b><b>Skills</b><b>Contact</b></div></div>', 56, 62],
+  ['Design Systems', 'Building scalable and consistent components, styles and guidelines', '<div class="sys"><div class="sw"><i style="background:#6A4BC4"></i><i style="background:#F4A6C6"></i><i style="background:#FFD27A"></i><i style="background:#A9E3D3"></i><i style="background:#3B3350"></i></div><div class="t">Aa <span>Work Sans</span><em>Caveat</em></div><div class="row"><span class="btn">Primary</span><span class="btn butter">Secondary</span></div></div>', 72, 66],
+  ['AI-Assisted Design', 'Using AI tools like Stitch and Lovable to explore ideas and turn designs into working prototypes faster', '<div class="ai"><div class="p">Idea in, working prototype out.</div><div class="g"><i></i><i></i><i></i></div></div>', 64, 60],
+  ['Graphic Design', 'Crafting posters, magazine covers and emailers with strong visual storytelling', '<div class="poster"><b>pixels<br>+ print</b><small>Harshita</small></div>', 62, 54]
 ];
-const TOOLS = ["Figma","FigJam","Framer","Canva","Google Stitch","Lovable","Claude","Figma Make","Notion"];
-const SOC = [
-  {n:"WhatsApp", k:"whatsapp", p:'<path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/>'},
-  {n:"LinkedIn", k:"linkedin", p:'<path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/>'},
-  {n:"Behance", k:"behance", p:'<path d="M8.2 11.2c.9-.4 1.5-1.2 1.5-2.4C9.7 6.6 8 5.5 6 5.5H1v13h5.3c2.2 0 4.2-1.1 4.2-3.6 0-1.6-.8-2.9-2.3-3.7zM3.9 7.8h1.8c.8 0 1.4.3 1.4 1.2 0 .8-.6 1.2-1.4 1.2H3.9zm2 8.4h-2v-3.4h2.1c1 0 1.7.4 1.7 1.7s-.8 1.7-1.8 1.7zM18 8.6c-2.9 0-4.9 2.2-4.9 5s1.9 5 4.9 5c2.3 0 3.8-1 4.5-3.2h-2.4c-.3.8-1.2 1.2-2 1.2-1.5 0-2.3-.9-2.3-2.4H23c.2-3.1-1.5-5.6-5-5.6zm-2.2 4c.1-1.2.9-2 2.1-2 1.3 0 1.9.7 2 2zM15.2 6h5.6v1.4h-5.6z"/>'}
-];
+const TOOLS = ['Figma', 'FigJam', 'Framer', 'Canva', 'Google Stitch', 'Lovable', 'Claude', 'Figma Make', 'Notion'];
+const NEEDS = ['UI Design', 'Website', 'Landing Page', 'Prototype', 'Magazine cover', 'Poster', 'Emailer'];
 
-const $ = s => document.querySelector(s);
-document.documentElement.classList.add("js");
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const src = p => `images/${p.img}.webp`;
+const press = (list, b) => list.forEach(x => x.setAttribute('aria-pressed', x === b));
 
-/* build work */
-$("#workList").innerHTML = PROJECTS.map((p,i)=>`
-  <article class="case rv ${i%2?'r':'l'}">
-    <div class="case-text">
-      <span class="num">project ${String(i+1).padStart(2,"0")}</span>
-      <h3>${p.t}</h3>
-      <p>${p.d}</p>
-      ${p.link ? `<a class="case-link" href="${p.link}" target="_blank" rel="noopener">View Project <span>↗</span></a>` : `<button class="case-link" data-i="${i}">View Project <span>→</span></button>`}
-    </div>
-    <div class="case-media" data-i="${i}" role="button" tabindex="0" aria-label="Open ${p.t}">
-      <img src="${IMG[p.img]}" alt="${p.t} preview" loading="lazy">
-      <span class="pill">${p.k}</span>
-    </div>
-  </article>`).join("");
+/* Headline: letters slide out to the left as the hero scrolls away */
+(() => {
+  if (calm) return;
+  const L = [];
+  [...$('#headline').children].forEach(w => { const t = w.textContent; w.textContent = ''; for (const c of t) { const i = document.createElement('i'); i.textContent = c; w.append(i); L.push(i); } });
+  let q = 0;
+  const go = () => {
+    q = 0;
+    const p = Math.min(1, Math.max(0, scrollY / (innerHeight * .32)));
+    L.forEach((l, i) => {
+      const k = Math.min(1, Math.max(0, (p - .5 * i / (L.length - 1)) / .5));
+      l.style.transform = k ? `translateX(${-Math.pow(k, .7) * innerWidth * 1.05}px)` : '';
+      l.style.opacity = Math.max(0, 1 - k * 1.35);
+      l.style.filter = k ? `blur(${k * 6}px)` : '';
+    });
+  };
+  addEventListener('scroll', () => { q = q || requestAnimationFrame(go); }, { passive: true });
+  go();
+})();
 
-function equalCards(){
-  const cards=[...document.querySelectorAll(".case")];
-  cards.forEach(c=>c.style.minHeight="");
-  const mx=Math.max(...cards.map(c=>c.getBoundingClientRect().height));
-  cards.forEach(c=>c.style.minHeight=mx+"px");
-}
-equalCards(); addEventListener("resize",equalCards);
-(document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(equalCards);
-const POLA = [{i:3,r:"-9deg",x:"-22%",y:"4%",r2:"-14deg",x2:"-42%",y2:"6%"},{i:0,r:"7deg",x:"20%",y:"6%",r2:"12deg",x2:"40%",y2:"8%"},{i:4,r:"-2deg",x:"0%",y:"-6%",r2:"0deg",x2:"0%",y2:"-12%"}];
-$("#stack").innerHTML = POLA.map(o=>`<button class="polaroid" data-i="${o.i}" style="--r:${o.r};--x:${o.x};--y:${o.y};--r2:${o.r2};--x2:${o.x2};--y2:${o.y2}" aria-label="Open ${PROJECTS[o.i].t}"><img src="${IMG[PROJECTS[o.i].img]}" alt=""><span>${PROJECTS[o.i].k}</span></button>`).join("");
-$("#skillGrid").innerHTML = SKILLS.map((s,i)=>`
-  <div class="skill rv" style="--c:${s.c};transition-delay:${(i%3)*.08}s">
-    <div class="ic"><svg viewBox="0 0 24 24">${s.i}</svg></div>
-    <h3>${s.t}</h3><p>${s.d}</p>
-  </div>`).join("");
+/* Progress bar, active link, menu */
+const links = $$('#links a'), parts = links.map(a => $(a.getAttribute('href')));
+const track = () => {
+  $('#progress').style.transform = `scaleX(${scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight)})`;
+  let on = 0; parts.forEach((s, i) => { if (s.getBoundingClientRect().top < innerHeight * .45) on = i; });
+  if ($('#contact').getBoundingClientRect().top < innerHeight * .45) on = -1;
+  links.forEach((a, i) => a.classList.toggle('on', i === on));
+};
+addEventListener('scroll', track, { passive: true }); track();
+const menu = open => { $('#links').classList.toggle('open', open); $('#burger').setAttribute('aria-expanded', open); $('#burger').setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); };
+$('#burger').onclick = () => menu(!$('#links').classList.contains('open'));
+links.forEach(a => a.addEventListener('click', () => menu(false)));
 
-const pills = TOOLS.map(t=>`<span class="tool">${t}</span>`).join("");
-$("#t1").innerHTML = pills + pills;
-
-const ico = s => `<svg viewBox="0 0 24 24" aria-hidden="true">${s.p}</svg>`;
-$("#socials").innerHTML = SOC.map(s=>`<a class="soc" href="${LINKS[s.k]}" target="_blank" rel="noopener" aria-label="${s.n}" title="${s.n}">${ico(s)}</a>`).join("");
-$("#footSoc").innerHTML = SOC.map(s=>`<li><a href="${LINKS[s.k]}" target="_blank" rel="noopener">${s.n}</a></li>`).join("");
-document.querySelectorAll('a[href="#"]').forEach(a=>a.addEventListener("click",e=>e.preventDefault()));
-
-/* reveal: only hide what's below the fold, so the first frame is complete */
-const rvs = [...document.querySelectorAll(".rv")];
-const vh = innerHeight;
-rvs.forEach(el=>{ if(el.getBoundingClientRect().top > vh*0.92) el.classList.add("wait"); else el.classList.add("in"); });
-const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.remove("wait"); e.target.classList.add("in"); io.unobserve(e.target);} }),{threshold:.15, rootMargin:"0px 0px -40px 0px"});
-rvs.forEach(el=>el.classList.contains("wait") && io.observe(el));
-
-/* scroll: progress, header, active link, to-top */
-const navLinks = [...document.querySelectorAll(".links a")];
-const secs = navLinks.map(a=>document.querySelector(a.getAttribute("href")));
-let activeIdx = 0, navLock = 0;
-const ind = document.createElement("li"); ind.className = "nav-ind"; ind.setAttribute("aria-hidden","true");
-const linkList = $("#links"); linkList.prepend(ind);
-function placeInd(i, hover){
-  const a = navLinks[i];
-  if(!a){ ind.style.width = "0px"; navLinks.forEach(l=>l.classList.remove("on")); return; }
-  ind.style.width = a.offsetWidth + "px";
-  ind.style.transform = `translateX(${a.offsetLeft}px)`;
-  ind.classList.toggle("hov", !!hover && i !== activeIdx);
-  navLinks.forEach((l,j)=>l.classList.toggle("on", j===i));
-}
-function setActive(i){
-  if(i === activeIdx && linkList.classList.contains("ready")) return;
-  activeIdx = i;
-  navLinks.forEach((a,j)=>{ a.classList.toggle("active", j===i); if(j===i) a.setAttribute("aria-current","true"); else a.removeAttribute("aria-current"); });
-  if(!linkList.matches(":hover")) placeInd(i);
-}
-navLinks.forEach((a,i)=>{
-  a.addEventListener("mouseenter",()=>placeInd(i,true));
-  a.addEventListener("focus",()=>placeInd(i,true));
-  a.addEventListener("blur",()=>placeInd(activeIdx));
-  a.addEventListener("click",()=>{ navLock = Date.now() + 1000; activeIdx = -1; setActive(i); placeInd(i); });
+/* Draggable stickers */
+$$('.sticker').forEach(s => {
+  let x = 0, y = 0;
+  s.addEventListener('pointerdown', e => {
+    const ox = e.clientX - x, oy = e.clientY - y; s.setPointerCapture(e.pointerId);
+    s.onpointermove = m => { x = m.clientX - ox; y = m.clientY - oy; s.style.setProperty('--dx', x + 'px'); s.style.setProperty('--dy', y + 'px'); };
+    s.onpointerup = s.onpointercancel = () => { s.onpointermove = null; };
+  });
 });
-linkList.addEventListener("mouseleave",()=>placeInd(activeIdx));
-function initInd(){ ind.style.transition = "none"; placeInd(activeIdx); ind.offsetWidth; ind.style.transition = ""; linkList.classList.add("ready"); }
-addEventListener("resize",()=>placeInd(activeIdx));
-(document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(initInd);
-setTimeout(initInd, 50);
-function onScroll(){
-  const h = document.documentElement.scrollHeight - innerHeight;
-  $("#progress").style.transform = `scaleX(${h>0?scrollY/h:0})`;
-  $("#top").classList.toggle("scrolled", scrollY>20);
-  $("#totop").classList.toggle("show", scrollY>600);
-  document.querySelectorAll(".rv.wait").forEach(el=>{ if(el.getBoundingClientRect().top < innerHeight*.95){ el.classList.remove("wait"); el.classList.add("in"); } });
-  if(Date.now() < navLock) return;
-  let best = 0, bt = -Infinity;
-  secs.forEach((s,i)=>{ if(!s) return; const t = s.getBoundingClientRect().top; if(t < innerHeight*.4 && t > bt){ bt = t; best = i; } });
-  const contact = $("#contact"), atContact = contact.getBoundingClientRect().top < innerHeight*.4 || innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
-  $("#hire").classList.toggle("here", atContact);
-  setActive(atContact ? -1 : best);
-}
-addEventListener("scroll", onScroll, {passive:true}); onScroll();
-$("#totop").onclick = ()=>scrollTo({top:0,behavior:"smooth"});
 
-/* mobile menu */
-const burger = $("#burger"), links = linkList;
-burger.onclick = ()=>{ const o = links.classList.toggle("open"); burger.setAttribute("aria-expanded", o); };
-navLinks.forEach(a=>a.addEventListener("click",()=>{ links.classList.remove("open"); burger.setAttribute("aria-expanded",false); }));
+/* Projects */
+$('#pola').innerHTML = [[3, 'Web Design', -7], [0, 'Interactive', 4], [4, 'Editorial', -3]].map(([p, label, r], i) => `<button type="button" data-open="${p}" style="--i:${i};--r:${r}deg" aria-label="Open ${PROJECTS[p].t}"><img src="${src(PROJECTS[p])}" alt=""><span>${label}</span></button>`).join('');
+let shown = [];
+const draw = f => {
+  shown = PROJECTS.map((_, i) => i).filter(i => f === 'all' || PROJECTS[i].g === f);
+  $('#cases').innerHTML = shown.map((i, n) => { const p = PROJECTS[i]; return `<article class="case" style="--n:${n};--tint:${p.tint}"><div class="case-txt"><span class="num">project 0${i + 1}</span><h3>${p.t}</h3><p>${p.d}</p><a class="btn" href="${p.link}" target="_blank" rel="noopener">View Project</a></div><button class="case-img" type="button" data-open="${i}" ${p.fit ? 'data-fit="contain"' : ''} aria-label="Open ${p.t}"><img src="${src(p)}" alt="${p.t} preview" loading="lazy"><span class="kind">${p.k}</span></button></article>`; }).join('');
+};
+draw('all');
+$$('#filter button').forEach((b, _, all) => b.onclick = () => { press(all, b); draw(b.dataset.f); });
 
-/* get in touch */
-$("#getInTouch").href = LINKS.whatsapp;
-$("#cvBtn").href = LINKS.cv;
+/* Project window */
+const view = $('#view'); let cur = 0;
+const show = i => {
+  cur = (i + PROJECTS.length) % PROJECTS.length; const p = PROJECTS[cur];
+  $('#vImg').src = src(p); $('#vImg').alt = p.t + ' preview'; $('#vNum').textContent = `project 0${cur + 1} · ${p.k}`;
+  $('#vTitle').textContent = p.t; $('#vText').textContent = p.d; $('#vLink').href = p.link; $('#vLink').textContent = p.cta;
+};
+document.addEventListener('click', e => { const b = e.target.closest('[data-open]'); if (b) { show(+b.dataset.open); view.showModal(); } });
+$('#vPrev').onclick = () => show(cur - 1); $('#vNext').onclick = () => show(cur + 1); $('#vClose').onclick = () => view.close();
+view.addEventListener('click', e => { if (e.target === view) view.close(); });
+view.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); });
 
-/* modal */
-let cur = 0; const modal = $("#modal"); let lastFocus;
-function show(i){
-  cur = (i+PROJECTS.length)%PROJECTS.length; const p = PROJECTS[cur];
-  $("#mImg").src = IMG[p.img]; $("#mImg").alt = p.t + " preview";
-  $("#mNum").textContent = `project ${String(cur+1).padStart(2,"0")} · ${p.k}`;
-  $("#mTitle").textContent = p.t; $("#mDesc").textContent = p.d;
-  const ml = $("#mLink"); ml.hidden = !p.link; if(p.link){ ml.href = p.link; ml.firstChild.textContent = p.cta + " "; }
-}
-function openM(i){ lastFocus=document.activeElement; show(i); modal.classList.add("open"); document.body.style.overflow="hidden"; $("#mClose").focus(); }
-function closeM(){ modal.classList.remove("open"); document.body.style.overflow=""; lastFocus && lastFocus.focus(); }
-document.addEventListener("click",e=>{ const t=e.target.closest("[data-i]"); if(t) openM(+t.dataset.i); });
-document.addEventListener("keydown",e=>{
-  const t=e.target.closest && e.target.closest(".case-media"); if(t && (e.key==="Enter"||e.key===" ")){ e.preventDefault(); openM(+t.dataset.i); }
-  if(!modal.classList.contains("open")) return;
-  if(e.key==="Escape") closeM(); if(e.key==="ArrowRight") show(cur+1); if(e.key==="ArrowLeft") show(cur-1);
+/* Skills canvas */
+$('#skillList').innerHTML = SKILLS.map((s, i) => `<button type="button" role="tab" id="tab${i}" aria-controls="canvas">${s[0].replace('&', '&amp;')}</button>`).join('');
+const tabs = $$('#skillList button');
+let auto = !calm;
+const skill = i => {
+  const [name, text, demo, x, y] = SKILLS[i];
+  tabs.forEach((t, k) => { t.setAttribute('aria-selected', k === i); t.tabIndex = k === i ? 0 : -1; });
+  $('#canvas').setAttribute('aria-labelledby', 'tab' + i); $('#canvasName').textContent = name; $('#skillText').textContent = text; $('#stage').innerHTML = `<div class="d">${demo}</div>`;
+  const c = $('#canvas'); $('#ghost').style.transform = `translate(${c.clientWidth * x / 100}px,${c.clientHeight * y / 100}px)`;
+};
+tabs.forEach((t, i) => {
+  t.onclick = () => { auto = false; skill(i); };
+  t.onkeydown = e => { const d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key]; if (d) { e.preventDefault(); auto = false; const n = (i + d + tabs.length) % tabs.length; skill(n); tabs[n].focus(); } };
 });
-$("#mClose").onclick = closeM; $("#mNext").onclick = ()=>show(cur+1); $("#mPrev").onclick = ()=>show(cur-1);
-modal.addEventListener("click",e=>{ if(e.target===modal) closeM(); });
+$('#stage').addEventListener('click', e => {
+  auto = false;
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.hasAttribute('aria-pressed')) b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true');
+  const pr = b.closest('#proto'); if (pr) { const [a, , z] = pr.children, first = b.closest('.phone') === a; a.style.opacity = first ? .35 : 1; z.style.opacity = first ? 1 : .35; }
+});
+$('#stage').addEventListener('input', e => { auto = false; if (e.target.id === 'size') $('.dot').style.setProperty('--s', e.target.value + 'px'); });
+skill(0);
+/* Until someone touches it, the canvas shows one skill after another */
+let seen = false, turn = 0;
+new IntersectionObserver(e => { seen = e[0].isIntersecting; }, { threshold: .4 }).observe($('#canvas'));
+setInterval(() => { if (auto && seen && !document.hidden && !$('.lab').matches(':hover,:focus-within')) skill(turn = (turn + 1) % SKILLS.length); }, 3600);
 
-/* pointer effects (desktop only) */
-const fine = matchMedia("(hover:hover) and (pointer:fine)").matches && !matchMedia("(prefers-reduced-motion:reduce)").matches;
-if(fine){
-  const c = $("#cursor"); let x=innerWidth/2,y=innerHeight/2,cx=x,cy=y;
-  addEventListener("mousemove",e=>{x=e.clientX;y=e.clientY;});
-  (function loop(){ cx+=(x-cx)*.18; cy+=(y-cy)*.18; c.style.left=cx+"px"; c.style.top=cy+"px"; requestAnimationFrame(loop); })();
-  document.querySelectorAll("a,button,.case-media,.skill,.tool,.values li").forEach(el=>{
-    el.addEventListener("mouseenter",()=>c.classList.add("big")); el.addEventListener("mouseleave",()=>c.classList.remove("big"));
+$('#marquee').innerHTML = `<div>${[0, 1, 2, 3].map(n => TOOLS.map(t => `<span${n ? ' aria-hidden="true"' : ''}>${t}</span>`).join('')).join('')}</div>`;
+
+/* Project brief to WhatsApp */
+$('#picks').innerHTML = NEEDS.map((n, i) => `<button type="button" id="need${i}" aria-pressed="false">${n}</button>`).join('');
+const message = () => {
+  const n = $$('#picks [aria-pressed=true]').map(b => b.textContent), who = $('#who').value.trim(), idea = $('#idea').value.trim();
+  return `Hi Harshita!${who ? ` I'm ${who}.` : ''}${n.length ? ` I need: ${n.join(', ')}.` : ' I have a project in mind.'}${idea ? `\n${idea}` : ''}`;
+};
+const preview = () => { $('#preview').textContent = message(); };
+$('#picks').onclick = e => { const b = e.target.closest('button'); if (b) { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true'); $('#err').textContent = ''; preview(); } };
+$('#brief').addEventListener('input', preview);
+$('#brief').addEventListener('submit', e => {
+  e.preventDefault();
+  if (!$('#picks [aria-pressed=true]') && !$('#idea').value.trim()) { $('#err').textContent = 'Pick what you need or write a line about the project.'; return; }
+  open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(message())}`, '_blank', 'noopener');
+});
+preview();
+
+/* Reveal on scroll */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+$$('.reveal').forEach(e => io.observe(e));
+
+/* 3D cursor: turns once as the page scrolls, then parks above the element in `stop-before`.
+   Frames are images/cursor/00.webp, 01.webp ... Set size, bottom and gap on <scroll-spin> in index.html. */
+(function () {
+  if (customElements.get('scroll-spin')) return;
+  customElements.define('scroll-spin', class extends HTMLElement {
+    connectedCallback() {
+      const g = n => this.getAttribute(n);
+      if (!this.cv) this.build({ w: +g('width'), h: +g('height'), f: Array.from({ length: +g('frames') }, (_, i) => g('src') + String(i).padStart(2, '0') + '.webp') });
+    }
+    build({ w, h, f }) {
+      const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, N = f.length, imgs = [];
+      this.style.cssText = 'position:fixed;left:50%;transform:translateX(-50%);z-index:40;pointer-events:none;line-height:0;bottom:' + (this.getAttribute('bottom') || '14vh');
+      const cv = this.cv = document.createElement('canvas'), cx = cv.getContext('2d');
+      cv.style.cssText = `height:${this.getAttribute('size') || '50vh'};width:auto;max-width:94vw;aspect-ratio:${w} / ${h};filter:drop-shadow(0 26px 34px rgba(59,51,80,.34))`;
+      this.appendChild(cv);
+      let cur = -1, queued = false;
+      const paint = i => {
+        let im = imgs[i];
+        for (let d = 1; !im && d < N; d++) im = imgs[(i + d) % N] || imgs[(i - d + N) % N];
+        if (!im) return;
+        cx.clearRect(0, 0, cv.width, cv.height); cx.drawImage(im, 0, 0, cv.width, cv.height);
+      };
+      const update = () => {
+        queued = false;
+        const r = cv.getBoundingClientRect(), k = Math.min(devicePixelRatio || 1, 2), W = Math.round(r.width * k), H = Math.round(r.height * k);
+        if (W && (cv.width !== W || cv.height !== H)) { cv.width = W; cv.height = H; cur = -1; }
+        const t = document.querySelector(this.getAttribute('stop-before'));
+        if (!t) return;
+        const y = scrollY, stop = Math.max(1, t.getBoundingClientRect().top + y - (+this.getAttribute('gap') || 20) - innerHeight + (parseFloat(getComputedStyle(this).bottom) || 0));
+        this.style.transform = `translateX(-50%) translateY(${-Math.max(0, y - stop)}px)`;
+        const i = calm ? 0 : Math.floor(Math.min(1, Math.max(0, y / stop)) * N) % N;
+        if (i !== cur) { cur = i; paint(i); }
+      };
+      this.go = () => { if (!queued) { queued = true; requestAnimationFrame(update); } };
+      const one = i => new Promise(ok => { const m = new Image(); m.onload = () => { imgs[i] = m; ok(); }; m.onerror = ok; m.src = f[i]; });
+      one(0).then(() => { cur = -1; this.go(); return Promise.all(f.map((_, i) => i && one(i))); }).then(() => { cur = -1; this.go(); });
+      addEventListener('scroll', this.go, { passive: true }); addEventListener('resize', this.go);
+      update();
+      this.animate([{ opacity: 0, scale: .8 }, { opacity: 1, scale: 1 }], { duration: calm ? 0 : 700, easing: 'cubic-bezier(.2,.9,.3,1)' });
+    }
+    disconnectedCallback() { removeEventListener('scroll', this.go); removeEventListener('resize', this.go); }
   });
-  document.querySelectorAll(".mag").forEach(b=>{
-    b.addEventListener("mousemove",e=>{ const r=b.getBoundingClientRect(); b.style.translate=`${(e.clientX-r.left-r.width/2)*.18}px ${(e.clientY-r.top-r.height/2)*.25}px`; });
-    b.addEventListener("mouseleave",()=>b.style.translate="");
-  });
-  const art=$("#heroArt"), por=$("#portrait");
-  addEventListener("mousemove",e=>{ const dx=(e.clientX/innerWidth-.5), dy=(e.clientY/innerHeight-.5); por.style.translate=`${dx*18}px ${dy*14}px`; art.querySelectorAll(".doodle").forEach((d,i)=>d.style.translate=`${dx*(i+1)*-10}px ${dy*(i+1)*-8}px`); });
-  document.querySelectorAll(".case-media img").forEach(img=>{
-    const m=img.parentElement;
-    m.addEventListener("mousemove",e=>{ const r=m.getBoundingClientRect(); img.style.transform=`scale(1.08) rotateY(${((e.clientX-r.left)/r.width-.5)*8}deg) rotateX(${-((e.clientY-r.top)/r.height-.5)*8}deg)`; });
-    m.addEventListener("mouseleave",()=>img.style.transform="");
-  });
-}
+})();
