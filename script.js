@@ -1,12 +1,12 @@
 /* Harshita Portfolio - edit projects, skills and tools here */
 const WHATSAPP = '919811591462';
 const PROJECTS = [
+  { t: 'TERRA: 3D Earth Website', k: 'Interactive 3D Website', g: 'web', img: 'terra', tint: '#CFE0FF', link: 'terra/index.html', cta: 'Visit Website', d: 'A scroll-driven 3D journey from Earth to the Moon, the Sun and all eight planets, then back inside our own world. Turn the globe, change the seasons and fly to any planet.' },
   { t: 'Tom & Jerry Fan Website', k: 'Interactive Web Design', g: 'web', img: 'tom', tint: '#FFE7B5', fit: 'contain', link: 'https://hrshii-1603.github.io/tom-jerry-website/', cta: 'Visit Website', d: 'A playful, responsive fan tribute to the classic cat-and-mouse duo, with a hidden cheese hunt, flip-card character files, trivia, a quiz and a Team Tom vs Team Jerry poll.' },
   { t: 'Infly Entertainment Music Website', k: 'Responsive Web Design', g: 'web', img: 'infly', tint: '#DCCFFF', link: 'https://inflyentertainment.netlify.app/', cta: 'Visit Website', d: 'A responsive website for Infly Entertainment, a music promotion agency for Punjabi, Folk, Hindi and Haryanvi artists, in a bold, modern layout.' },
   { t: 'Xntrova Digital Marketing Website', k: 'Landing Page', g: 'web', img: 'xntrova', tint: '#C9EDE2', link: 'https://www.behance.net/gallery/256709553/Digital-Marketing-Website', cta: 'View on Behance', d: 'A clean, conversion-focused landing page for Xntrova, a digital marketing agency, presenting its SEO, ads, social media and web services with clear calls to action.' },
   { t: 'Luxury Salon Website', k: 'Web Design', g: 'web', img: 'salon', tint: '#FBD3E2', link: 'https://www.behance.net/gallery/243302317/Luxury-Salon-Website', cta: 'View on Behance', d: 'A responsive luxury salon website designed to deliver an elegant and smooth user experience.' },
-  { t: 'Dark Luxury Magazine Design', k: 'Editorial', g: 'print', img: 'darkmag', tint: '#FFE7B5', link: 'https://www.behance.net/gallery/246849961/Dark-Luxury-Magazine-Design', cta: 'View on Behance', d: 'A bold, elegant magazine cover showcasing modern Indian fashion with flowing red fabric and a classy, powerful aesthetic.' },
-  { t: 'A Fashion Magazine', k: 'Editorial', g: 'print', img: 'fashion', tint: '#DCCFFF', link: 'https://www.behance.net/gallery/246849543/A-Fashion-Magazine', cta: 'View on Behance', d: 'A premium magazine cover series for The Fashion Vila exploring 2026 trends in a bold “Dark Luxury” style with clean, modern typography.' }
+  { t: 'Social Media Creatives', k: 'Social Media Design', g: 'print', img: 'social', tint: '#DCCFFF', link: 'https://drive.google.com/drive/folders/1JwyglOQYpRVt4IYpF2zgFNRfxNWkHfoL', cta: 'View Samples', d: 'A selection of social media posts for food, solar, wellness, jewellery and fashion brands, along with festive greetings. Each one is designed to stop the scroll and stay true to the brand.' }
 ];
 const phone = (c, label = '') => `<div class="phone ${c}"><div class="ph"></div><div class="l"></div><div class="l b"></div><button class="cta" type="button">${label}</button></div>`;
 const heart = '<svg viewBox="0 0 24 24"><path d="M12 21C3 15 1.500 10.500 3 7c1.800-4 7-4 9 0 2-4 7.200-4 9 0 1.500 3.500 0 8-9 14z"/></svg>';
@@ -74,7 +74,7 @@ $$('.sticker').forEach(s => {
 });
 
 /* Projects */
-$('#pola').innerHTML = [[3, 'Web Design', -7], [0, 'Interactive', 4], [4, 'Editorial', -3]].map(([p, label, r], i) => `<button type="button" data-open="${p}" style="--i:${i};--r:${r}deg" aria-label="Open ${PROJECTS[p].t}"><img src="${src(PROJECTS[p])}" alt=""><span>${label}</span></button>`).join('');
+$('#pola').innerHTML = [[4, 'Web Design', -7], [1, 'Interactive', 4], [5, 'Social Media', -3]].map(([p, label, r], i) => `<button type="button" data-open="${p}" style="--i:${i};--r:${r}deg" aria-label="Open ${PROJECTS[p].t}"><img src="${src(PROJECTS[p])}" alt=""><span>${label}</span></button>`).join('');
 let shown = [];
 const draw = f => {
   shown = PROJECTS.map((_, i) => i).filter(i => f === 'all' || PROJECTS[i].g === f);
